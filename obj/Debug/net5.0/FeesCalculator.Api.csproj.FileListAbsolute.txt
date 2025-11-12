@@ -1,0 +1,66 @@
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\appsettings.Development.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\appsettings.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.exe
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.deps.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.runtimeconfig.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.runtimeconfig.dev.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.pdb
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\Microsoft.OpenApi.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.csproj.AssemblyReference.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.AssemblyInfoInputs.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.AssemblyInfo.cs
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.csproj.CoreCompileInputs.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\scopedcss\bundle\FeesCalculator.Api.styles.css
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\FeesCalculator.Api.StaticWebAssets.Manifest.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\FeesCalculator.Api.StaticWebAssets.Pack.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\msbuild.FeesCalculator.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\msbuild.build.FeesCalculator.Api.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\msbuild.buildMultiTargeting.FeesCalculator.Api.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\msbuild.buildTransitive.FeesCalculator.Api.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.RazorTargetAssemblyInfo.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.csproj.CopyComplete
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\refint\FeesCalculator.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.pdb
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.genruntimeconfig.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\FeesCalculatorApi\obj\Debug\net5.0\ref\FeesCalculator.Api.dll
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\appsettings.Development.json
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\appsettings.json
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.exe
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.deps.json
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.runtimeconfig.json
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.runtimeconfig.dev.json
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.dll
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\FeesCalculator.Api.pdb
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\Microsoft.OpenApi.dll
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.csproj.AssemblyReference.cache
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.AssemblyInfoInputs.cache
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.AssemblyInfo.cs
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.csproj.CoreCompileInputs.cache
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\scopedcss\bundle\FeesCalculator.Api.styles.css
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\FeesCalculator.Api.StaticWebAssets.Manifest.cache
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\FeesCalculator.Api.StaticWebAssets.Pack.cache
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\msbuild.FeesCalculator.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\msbuild.build.FeesCalculator.Api.props
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\msbuild.buildMultiTargeting.FeesCalculator.Api.props
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\staticwebassets\msbuild.buildTransitive.FeesCalculator.Api.props
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.RazorTargetAssemblyInfo.cache
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.csproj.CopyComplete
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.dll
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\refint\FeesCalculator.Api.dll
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.pdb
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\FeesCalculator.Api.genruntimeconfig.cache
+D:\Users\אביגיל\Desktop\מבחן בית\FeesCalculatorApi\obj\Debug\net5.0\ref\FeesCalculator.Api.dll

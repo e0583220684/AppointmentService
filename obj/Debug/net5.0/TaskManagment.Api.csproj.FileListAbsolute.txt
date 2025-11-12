@@ -1,0 +1,97 @@
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\appsettings.Development.json
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\appsettings.json
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.exe
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.deps.json
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.runtimeconfig.json
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.runtimeconfig.dev.json
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.dll
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\ref\TaskManagment.Api.dll
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.pdb
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\Microsoft.OpenApi.dll
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Tehila\taskManagment\TaskManagment.Api\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.csprojAssemblyReference.cache
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.AssemblyInfoInputs.cache
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.AssemblyInfo.cs
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.csproj.CoreCompileInputs.cache
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\TaskManagment.Api.StaticWebAssets.Manifest.cache
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\TaskManagment.Api.StaticWebAssets.xml
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\scopedcss\bundle\TaskManagment.Api.styles.css
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.RazorTargetAssemblyInfo.cache
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.csproj.CopyComplete
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.dll
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\ref\TaskManagment.Api.dll
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.pdb
+D:\Tehila\taskManagment\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.genruntimeconfig.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\appsettings.Development.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\appsettings.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.StaticWebAssets.xml
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.exe
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.deps.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.runtimeconfig.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.runtimeconfig.dev.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.pdb
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\Microsoft.OpenApi.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.csproj.AssemblyReference.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.AssemblyInfoInputs.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.AssemblyInfo.cs
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.csproj.CoreCompileInputs.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\scopedcss\bundle\TaskManagment.Api.styles.css
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\TaskManagment.Api.StaticWebAssets.Manifest.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\TaskManagment.Api.StaticWebAssets.Pack.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\msbuild.TaskManagment.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\msbuild.build.TaskManagment.Api.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\msbuild.buildMultiTargeting.TaskManagment.Api.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\msbuild.buildTransitive.TaskManagment.Api.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.RazorTargetAssemblyInfo.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.csproj.CopyComplete
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\refint\TaskManagment.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.pdb
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.genruntimeconfig.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\TaskManagment.Api\obj\Debug\net5.0\ref\TaskManagment.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.csproj.AssemblyReference.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.AssemblyInfoInputs.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.AssemblyInfo.cs
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.csproj.CoreCompileInputs.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\refint\TaskManagment.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.pdb
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\appsettings.Development.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\appsettings.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.StaticWebAssets.xml
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.exe
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.deps.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.runtimeconfig.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.runtimeconfig.dev.json
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\TaskManagment.Api.pdb
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\Microsoft.OpenApi.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\bin\Debug\net5.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\scopedcss\bundle\TaskManagment.Api.styles.css
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\TaskManagment.Api.StaticWebAssets.Manifest.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\TaskManagment.Api.StaticWebAssets.Pack.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\msbuild.TaskManagment.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\msbuild.build.TaskManagment.Api.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\msbuild.buildMultiTargeting.TaskManagment.Api.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\staticwebassets\msbuild.buildTransitive.TaskManagment.Api.props
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.RazorTargetAssemblyInfo.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.csproj.CopyComplete
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\TaskManagment.Api.genruntimeconfig.cache
+D:\Users\אלישבע\מינהל התיכנון מבחן בית\נסיון\TaskManagment.Api\obj\Debug\net5.0\ref\TaskManagment.Api.dll
