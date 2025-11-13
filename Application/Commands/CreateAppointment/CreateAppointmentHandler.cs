@@ -21,7 +21,6 @@ namespace AppointmentService.Api.Application.Commands.CreateAppointment
             _repository = repository;
             _logger = logger;
         }
-
         public async Task<ObjectId> Handle(CreateAppointmentCommand command, CancellationToken cancellationToken)
         {
             try
